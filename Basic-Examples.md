@@ -1,1 +1,5 @@
-Welcome to the mongo_ql wiki!
+
+# `$add`
+```ruby
+sub_total + tax #=> { "$add": ["$sub_total", "$tax"] }
+```
